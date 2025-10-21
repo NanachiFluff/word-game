@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Word Guess Chat (Socket.IO)</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>Guess the Word:</h1>
+      <div id="maskedWord" class="masked">_ _ _ _ _</div>
+    </header>
+
+    <main>
+      <div id="chatBox" class="chatBox"></div>
+      <form id="form" autocomplete="off">
+        <input id="input" placeholder="enter your guess or chat here" autocomplete="off" />
+        <button type="submit">Submit</button>
+        <button type="button" id="giveupBtn" class="giveup">Give Up</button>
+      </form>
+    </main>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
